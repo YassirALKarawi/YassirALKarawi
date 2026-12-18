@@ -1,27 +1,40 @@
-### Dr. Yassir Al-Karawi · Yassir Al-Ameen
-Assistant Professor of Communications Engineering, University of Diyala, Iraq · PhD, Brunel University London (2024)
+# Dr. Yassir Al-Karawi
 
-I build reproducible simulation software for secure, intelligent and energy-efficient 6G networks, covering Open RAN, digital twins, ISAC, quantum communications and optical performance monitoring.
+**Assistant Professor of Communications Engineering · University of Diyala, Iraq**  
+PhD in Electronic and Electrical Engineering · Brunel University London, 2024
 
-**Find and cite my research**
+[Research website](https://yassiralkarawi.github.io/) · [Publications & full texts](https://yassiralkarawi.github.io/publications.html#papers) · [ORCID](https://orcid.org/0000-0003-2959-3893) · [Google Scholar](https://scholar.google.com/citations?user=Dg_tAlkAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yassir-ameen-al-karawi-67501243/)
 
-[Publications and full texts](https://yassiralkarawi.github.io/publications.html#papers) · [BibTeX](https://yassiralkarawi.github.io/publications.bib) · [RIS](https://yassiralkarawi.github.io/publications.ris) · [CSL JSON](https://yassiralkarawi.github.io/publications.csl.json) · [Software and archived releases](https://yassiralkarawi.github.io/publications.html#software)
+I study how wireless and optical networks make decisions when measurements are noisy, delayed or incomplete. My research combines Open RAN, digital twins, machine learning and quantum sensing.
 
-My papers appear under Yassir Al-Karawi, Yassir A. Ahmad and Yassir A. Ahmed. The individual records include IEEE and APA references with the published author order.
+## Research software
 
-**Research by question**
+Each project links to its setup instructions. After installing the dependencies, run the example from the repository root.
 
-- [How do noise and false alarms affect quantum radar detection?](https://yassiralkarawi.github.io/topics/quantum-radar-and-sensing.html) · [Secure 6G and quantum communications](https://yassiralkarawi.github.io/topics/quantum-communications-mobile-networks.html)
-- [Where should mobile cloud processing run?](https://yassiralkarawi.github.io/topics/mobile-cloud-placement-5g-energy.html) · [Open RAN energy and optical backhaul](https://yassiralkarawi.github.io/topics/energy-efficient-open-ran.html)
-- [How can an FPGA process filters and lossless Huffman codes?](https://yassiralkarawi.github.io/topics/fpga-digital-filters-huffman-coding.html) · [OFDM peak power and spectrum sensing](https://yassiralkarawi.github.io/topics/ofdm-papr-spectrum-sensing.html)
-- [How can airborne and terrestrial links share spectrum?](https://yassiralkarawi.github.io/topics/haps-spectrum-sharing-terrestrial-interference.html) · [All research guides and reference lists](https://yassiralkarawi.github.io/topics.html)
+| Project | Research task | Example or source |
+| :--- | :--- | :--- |
+| [**MT-OPMNet**](https://github.com/YassirALKarawi/MT-OPMNet) | Estimate optical signal-to-noise ratio and identify the modulation format with a single model. | [`python main.py --mode train --fast`](https://github.com/YassirALKarawi/MT-OPMNet/blob/main/main.py) |
+| [**KPM-Bridge**](https://github.com/YassirALKarawi/kpm-bridge-open6g-ran) | Test whether an xApp can use measurements from different Open RAN implementations. | [`make smoke`](https://github.com/YassirALKarawi/kpm-bridge-open6g-ran/blob/main/Makefile) |
+| [**Q-ROC**](https://github.com/YassirALKarawi/q-roc-open6g-ran) | Check whether reversing the order of two xApp actions changes the outcome. | [`make quick`](https://github.com/YassirALKarawi/q-roc-open6g-ran/blob/main/Makefile) |
+| [**QDT-ISAC**](https://github.com/YassirALKarawi/qdt-isac-6g) | Vary digital twin delay and measure its effect on sensing and communication. | [`python main.py --sweep twin_delay`](https://github.com/YassirALKarawi/qdt-isac-6g/blob/main/main.py) |
+| [**Trust-aware ISAC**](https://github.com/YassirALKarawi/trust-aware-isac-sim) | Compare a trust-aware controller with baseline policies under unreliable telemetry. | [`python src/run_baseline.py`](https://github.com/YassirALKarawi/trust-aware-isac-sim/blob/main/src/run_baseline.py) |
+| [**Carbon-aware SFC**](https://github.com/YassirALKarawi/carbon-aware-sfc) | Compare service placement policies as the carbon intensity of electricity changes. | [`python lcavo_sim.py --quick`](https://github.com/YassirALKarawi/carbon-aware-sfc/blob/main/lcavo_sim.py) |
+| [**TABDT**](https://github.com/YassirALKarawi/tabdt-reproducibility) | Estimate remaining equipment life when sensor packets arrive late, out of order or not at all. | [`tab_dt_simulation.py`](https://github.com/YassirALKarawi/tabdt-reproducibility/blob/main/tab_dt_simulation.py) |
 
-**Selected research software**
-- [MT-OPMNet](https://github.com/YassirALKarawi/MT-OPMNet): multi-task deep learning for optical performance monitoring ([IET Networks, 2026](https://doi.org/10.1049/ntw2.70038))
-- [qdt-isac-6g](https://github.com/YassirALKarawi/qdt-isac-6g): quantum-assisted digital twin for secure ISAC in 6G Open RAN
-- [tabdt-reproducibility](https://github.com/YassirALKarawi/tabdt-reproducibility): trust and age Bayesian digital twins
-- [carbon-aware-sfc](https://github.com/YassirALKarawi/carbon-aware-sfc): carbon-aware service function chain placement
+## Papers and reproducibility
 
-**Teaching** · [SignalLab](https://yassiralkarawi.github.io/signal-lab/?lang=en) · [5G radio planning](https://yassiralkarawi.github.io/5g-lab/?lang=en) · [6G digital twin](https://yassiralkarawi.github.io/6g-twin/) · [O-RAN City Lab](https://yassiralkarawi.github.io/oran-lab/)
+- **Optical monitoring** · [MT-OPMNet in *IET Networks*](https://doi.org/10.1049/ntw2.70038) · [Training configuration](https://github.com/YassirALKarawi/MT-OPMNet/blob/main/configs/default.json)
+- **Quantum radar** · [Adaptive detection under thermal loss](https://doi.org/10.1109/TAES.2025.3650733) · [Research guide](https://yassiralkarawi.github.io/topics/quantum-radar-and-sensing.html)
+- **Predictive maintenance** · [TABDT manuscript](https://github.com/YassirALKarawi/tabdt-reproducibility/blob/main/main.pdf) · [Archived software release v19](https://doi.org/10.5281/zenodo.21861066)
 
-[Website](https://yassiralkarawi.github.io) · [ORCID](https://orcid.org/0000-0003-2959-3893) · [Google Scholar](https://scholar.google.com/citations?user=Dg_tAlkAAAAJ) · [LinkedIn](https://www.linkedin.com/in/yassir-ameen-al-karawi-67501243/)
+For the published author order, use the individual paper records. My publications also appear under **Yassir A. Ahmad** and **Yassir A. Ahmed**. I use **Dr. Yassir Al-Ameen** in teaching.
+
+[Download BibTeX](https://yassiralkarawi.github.io/publications.bib) · [RIS](https://yassiralkarawi.github.io/publications.ris) · [CSL JSON](https://yassiralkarawi.github.io/publications.csl.json) · [Software archives](https://yassiralkarawi.github.io/publications.html#software)
+
+## Explore by topic
+
+[Open RAN security](https://yassiralkarawi.github.io/topics/open-ran-cybersecurity.html) · [Network energy](https://yassiralkarawi.github.io/topics/energy-efficient-open-ran.html) · [Quantum communications](https://yassiralkarawi.github.io/topics/quantum-communications-mobile-networks.html) · [Spectrum sensing](https://yassiralkarawi.github.io/topics/cognitive-radio-spectrum-sensing.html) · [All research guides](https://yassiralkarawi.github.io/topics.html)
+
+## Interactive teaching labs
+
+[SignalLab](https://yassiralkarawi.github.io/signal-lab/?lang=en) · [5G radio planning](https://yassiralkarawi.github.io/5g-lab/?lang=en) · [6G digital twin](https://yassiralkarawi.github.io/6g-twin/) · [O-RAN City Lab](https://yassiralkarawi.github.io/oran-lab/)
