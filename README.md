@@ -5,9 +5,16 @@ I build reproducible simulation software for secure, intelligent and energy-effi
 
 **Find and cite my research**
 
-[Publications and full texts](https://yassiralkarawi.github.io/publications.html#papers) · [BibTeX](https://yassiralkarawi.github.io/publications.bib) · [RIS](https://yassiralkarawi.github.io/publications.ris) · [Software and archived releases](https://yassiralkarawi.github.io/publications.html#software)
+[Publications and full texts](https://yassiralkarawi.github.io/publications.html#papers) · [BibTeX](https://yassiralkarawi.github.io/publications.bib) · [RIS](https://yassiralkarawi.github.io/publications.ris) · [CSL JSON](https://yassiralkarawi.github.io/publications.csl.json) · [Software and archived releases](https://yassiralkarawi.github.io/publications.html#software)
 
 My papers appear under Yassir Al-Karawi, Yassir A. Ahmad and Yassir A. Ahmed. The individual records include IEEE and APA references with the published author order.
+
+**Research by question**
+
+- [How do noise and false alarms affect quantum radar detection?](https://yassiralkarawi.github.io/topics/quantum-radar-and-sensing.html) · [Secure 6G and quantum communications](https://yassiralkarawi.github.io/topics/quantum-communications-mobile-networks.html)
+- [Where should mobile cloud processing run?](https://yassiralkarawi.github.io/topics/mobile-cloud-placement-5g-energy.html) · [Open RAN energy and optical backhaul](https://yassiralkarawi.github.io/topics/energy-efficient-open-ran.html)
+- [How can an FPGA process filters and lossless Huffman codes?](https://yassiralkarawi.github.io/topics/fpga-digital-filters-huffman-coding.html) · [OFDM peak power and spectrum sensing](https://yassiralkarawi.github.io/topics/ofdm-papr-spectrum-sensing.html)
+- [How can airborne and terrestrial links share spectrum?](https://yassiralkarawi.github.io/topics/haps-spectrum-sharing-terrestrial-interference.html) · [All research guides and reference lists](https://yassiralkarawi.github.io/topics.html)
 
 **Selected research software**
 - [MT-OPMNet](https://github.com/YassirALKarawi/MT-OPMNet): multi-task deep learning for optical performance monitoring ([IET Networks, 2026](https://doi.org/10.1049/ntw2.70038))
